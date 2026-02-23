@@ -1,0 +1,4 @@
+Jan 10 10:00:01 Failed password for root from 192.168.1.10
+Jan 10 10:01:02 Accepted password for user from 192.168.1.15
+Jan 10 10:02:05 Failed password for admin from 192.168.1.10
+Jan 10 10:05:00 Failed password for root from 192.168.1.20

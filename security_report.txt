@@ -1,0 +1,7 @@
+Security Log Report
+Generated on: 2026-02-23 07:07:19.937602
+
+Total Failed Attempts: 3
+
+192.168.1.10 -> 2 failed attempts
+192.168.1.20 -> 1 failed attempts
